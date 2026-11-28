@@ -304,3 +304,80 @@ a { color: inherit; text-decoration: none; }
 .modal p a { color: var(--naranja-2); font-weight: 600; }
 .modal form { margin: 0; }
 @media (max-width: 800px) { .wa-flotante { width: 54px; height: 54px; right: 1rem; bottom: 1rem; } }
+
+/* ---------------------------------------------------------------- Empresas */
+.boton--secundario { background: var(--azul); }
+.boton--secundario:hover { background: var(--azul-2); }
+.nav__item--empresas { margin-left: auto; }
+.nav__item--empresas + .nav__item--contacto { margin-left: 0; }
+.nav__contador { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin-left: .3rem; border-radius: 10px; background: var(--naranja); color: #fff; font-size: .72rem; font-weight: 800; vertical-align: 1px; }
+.nav__contador[hidden] { display: none; }
+
+.emp-hero { position: relative; color: #fff; background: radial-gradient(circle at 80% 40%, rgb(240 138 28 / .2), transparent 45%), linear-gradient(115deg, #0f2133 0%, var(--azul) 45%, var(--azul-2) 100%); }
+.emp-hero__fila { display: grid; grid-template-columns: 1.15fr 1fr; gap: 3rem; align-items: center; padding: 3.5rem 0 4rem; }
+.emp-pasos { list-style: none; counter-reset: paso; margin: 0; padding: 0; display: grid; gap: .9rem; }
+.emp-pasos li { counter-increment: paso; position: relative; padding: 1rem 1.1rem 1rem 4rem; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .12); border-radius: 12px; color: #d5dde7; }
+.emp-pasos li::before { content: counter(paso); position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); width: 2.2rem; height: 2.2rem; display: grid; place-items: center; border-radius: 50%; background: var(--naranja); color: #fff; font-weight: 800; }
+.emp-pasos strong { display: block; color: #fff; font-size: 1.05rem; }
+
+.emp-ventajas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.emp-ventaja { padding: 1.25rem; border: 1px solid var(--gris-1); border-top: 4px solid var(--naranja); border-radius: var(--radio); }
+.emp-ventaja h3 { margin: 0 0 .4rem; color: var(--azul); font-size: 1.05rem; }
+.emp-ventaja p { margin: 0; color: #4a5563; font-size: .93rem; }
+
+.emp-form { display: grid; grid-template-columns: 1fr 2.2fr; gap: 2.5rem; align-items: start; }
+.emp-form__intro p { color: #4a5563; }
+.emp-form__ayuda { background: var(--gris-0); padding: .8rem 1rem; border-radius: 8px; font-size: .92rem; }
+.emp-form > .aviso, .emp-form > form { grid-column: 2; }
+.emp-form > .aviso { margin-bottom: 0; }
+#form-presupuesto { border: 1px solid var(--gris-1); border-top: 4px solid var(--naranja); border-radius: var(--radio); padding: 1.5rem; }
+.emp-bloque { border: 0; padding: 0; margin: 0 0 1.25rem; min-width: 0; }
+.emp-bloque legend { font-weight: 800; color: var(--azul); text-transform: uppercase; letter-spacing: .05em; font-size: .85rem; margin-bottom: .75rem; }
+.campos-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 1rem; }
+.campo select { font: inherit; padding: .62rem .8rem; border: 1px solid #cdd3dc; border-radius: 8px; background: #fff; }
+.campo select:focus { outline: 2px solid var(--naranja); outline-offset: 0; border-color: var(--naranja); }
+
+.lista-presupuesto { margin-bottom: .75rem; }
+.lista-presupuesto__vacia { margin: 0; padding: 1rem; text-align: center; color: var(--gris-3); background: var(--gris-0); border: 1px dashed #cdd3dc; border-radius: 8px; font-size: .92rem; }
+.lista-presupuesto__tabla { width: 100%; border-collapse: collapse; }
+.lista-presupuesto__tabla th { text-align: left; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; color: var(--gris-3); padding: 0 .4rem .4rem; }
+.lista-presupuesto__tabla th small { text-transform: none; letter-spacing: 0; font-weight: 400; }
+.lista-presupuesto__tabla td { padding: .45rem .4rem; border-top: 1px solid var(--gris-1); vertical-align: middle; }
+.lp__producto { display: flex; align-items: center; gap: .6rem; font-size: .9rem; font-weight: 600; }
+.lp__producto img { width: 44px; height: 44px; object-fit: contain; border: 1px solid var(--gris-1); border-radius: 6px; flex: none; background: #fff; }
+.lp__producto a:hover { color: var(--naranja-2); }
+.lista-presupuesto__tabla input { font: inherit; width: 100%; padding: .45rem .55rem; border: 1px solid #cdd3dc; border-radius: 6px; }
+.lista-presupuesto__tabla td:nth-child(2) { width: 90px; }
+.lista-presupuesto__tabla td:nth-child(3) { width: 34%; }
+.lp__quitar { width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--gris-0); color: var(--gris-3); font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.lp__quitar:hover { background: #fde4e1; color: #b42318; }
+.agregar-producto { position: relative; }
+.agregar-producto input { width: 100%; font: inherit; padding: .65rem .9rem; border: 2px dashed #cdd3dc; border-radius: 8px; background: #fff; }
+.agregar-producto input:focus { outline: none; border-style: solid; border-color: var(--naranja); }
+
+.aviso-flotante { position: fixed; left: 50%; bottom: 1.5rem; transform: translate(-50%, 150%); z-index: 70; max-width: calc(100% - 2rem); padding: .85rem 1.2rem; border-radius: 10px; background: var(--azul); color: #fff; box-shadow: var(--sombra); font-size: .95rem; transition: transform .3s ease; }
+.aviso-flotante.visible { transform: translate(-50%, 0); }
+.aviso-flotante a { color: var(--naranja); font-weight: 700; }
+
+@media (max-width: 1000px) {
+    .emp-ventajas { grid-template-columns: repeat(2, 1fr); }
+    .emp-form { grid-template-columns: 1fr; gap: 1rem; }
+    .emp-form > .aviso, .emp-form > form { grid-column: 1; }
+}
+@media (max-width: 800px) {
+    .nav__item--empresas { margin-left: 0; }
+    .emp-hero__fila { grid-template-columns: 1fr; gap: 1.75rem; padding: 2rem 0 3rem; }
+    .emp-ventajas, .campos-3 { grid-template-columns: 1fr; }
+    #form-presupuesto { padding: 1.1rem; }
+    .lista-presupuesto__tabla thead { display: none; }
+    .lista-presupuesto__tabla tr { display: grid; grid-template-columns: 80px 1fr 36px; gap: .4rem; padding: .6rem 0; border-top: 1px solid var(--gris-1); }
+    .lista-presupuesto__tabla td { border: 0; padding: 0; width: auto !important; }
+    .lista-presupuesto__tabla td.lp__producto { grid-column: 1 / -1; }
+    .aviso-flotante { bottom: 5.5rem; }
+}
+
+/* Que la cabecera fija no tape los destinos de los anclas (#presupuesto, #categorias) */
+#presupuesto, #categorias { scroll-margin-top: 120px; }
+@media (max-width: 800px) { #presupuesto, #categorias { scroll-margin-top: 130px; } }
+.emp-form__intro { grid-row: 1 / span 2; }
+@media (max-width: 1000px) { .emp-form__intro { grid-row: auto; } }

@@ -34,6 +34,9 @@
 
     const esc = (s) => (s || '').toString().replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
+    // Lo usa también presupuesto.js (se carga después).
+    window.Patton = { cargar, buscar, esc };
+
     const tarjetas = (items) => '<div class="grilla">' + items.map((p) =>
         '<a href="' + esc(p.u) + '" class="tarjeta"><div class="tarjeta__img">' +
         (p.i ? '<img src="' + esc(p.i) + '" alt="' + esc(p.n) + '" loading="lazy">' : '<span class="tarjeta__sinimg">Sin foto</span>') +
